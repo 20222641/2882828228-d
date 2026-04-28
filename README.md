@@ -71,7 +71,7 @@
 
   <script>
     // ⚠️ 여기에 구글 스프레드시트 웹 게시 CSV 링크를 꼭 넣어주세요!
-    const csvUrl = 'https://docs.google.com/spreadsheets/d/1WbBuZokGh77HuEmz8pP9YDtpnYyRjz1kA9IhObQl45w/edit?usp=sharing';
+    const https://docs.google.com/spreadsheets/d/1WbBuZokGh77HuEmz8pP9YDtpnYyRjz1kA9IhObQl45w/edit?usp=sharing;
 
     // 탭 전환 기능
     function openTab(tabName, btn) {
